@@ -50,6 +50,7 @@ DevOps
 | - | ![redhatcentos 🪙🌶️🎩](https://github.com/miozilla/redhatcentos) | Cloud SDK Virtual Machine | Red Hat Enterprise Level (RHEL) 9, CentOS 9, RPM, yum | 
 | - | ![redisossentmig 🧧⚡🗄️](https://github.com/miozilla/redisossentmig) | OSS to Redis Enterprise Migration | Scaling Microservices Apps, e-Commerce, Google Cloud, Redis Input Output Tool (RIOT), Kubernetes | 
 | - | ![stepsightbird 👣🔭🦅](https://github.com/miozilla/stepsightbird) | Bird Sighting | AWS Step Functions, Lambda, SNS, Cloud9, Cognito |
+| - | ![studmgmtsys 🧑‍🎓#️⃣](https://github.com/miozilla/studmgmtsys) | Student Management System | C#, .NET Console Application, OOP, Inheritance, Interfaces, Encapsulation, Collections, LINQ, Exception handling, File persistence |
 | - | ![terraformgm](https://github.com/miozilla/terraformgm) | Terraform GCP | Terraform |
 | - | ![unittest 🐍🧪🐛](https://github.com/miozilla/unittest) | Unit Testing | Python, Bug Fixes, Try Except, Assertion, Missing parameters |
 | - | ![webhooksbot 🚚🛒📧](https://github.com/miozilla/webhooksbot) | Inventory Management | AppSheet, Google Chat, Webhooks, Automation Bots, Notification, Product, Shipping, REST API, Integration | 
