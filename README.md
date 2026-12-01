@@ -23,6 +23,7 @@ DevOps
 | - | ![compsol 💻📈](https://github.com/miozilla/compsol) | Computing Solutions | Application Performance Upgrade, Workload, EC2, Instance Type, AWS Systems Manager (SSM), Session Manager, Console |
 | - | ![contapp001 🐳](https://github.com/miozilla/contapp001) | Container App | K8s, mcr, container-app |
 | - | ![controlmdag Ⓜ️🗡️](https://github.com/miozilla/controlmdag) | BMC Control-M Migration | Control M, Apache Airflow, DAGify, Composer | 
+| - | ![databricksapp01-qs 🧱⛈️](https://github.com/miozilla/databricksapp01-qs) | Weather App | Databricks Apps, Flask |
 | - | ![dockergcp 🐳👖⚓](https://github.com/miozilla/dockergcp) | Docker Container | Cloud Shell, Docker, Google Artifact Registry, Vulnerability | 
 | - | ![ec2azha 🏛️🏛️](https://github.com/miozilla/ec2azha) | Stabilization System | HA, Availability Zones, EC2, AWS Global Infrastructure |
 | - | ![eventgridmqtt 🚡](https://github.com/miozilla/eventgridmqtt) | Event Grid | Event Grid, MQTT  |
